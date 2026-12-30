@@ -1,0 +1,48 @@
+{
+  "name": "giftos",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "migrate": "ts-node --project tsconfig.scripts.json scripts/migrate-sqlite-to-mongo.ts",
+    "db:export": "node scripts/export-sqlite.js",
+    "db:health": "ts-node --project tsconfig.scripts.json scripts/check-mongo.ts"
+  },
+  "dependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/uuid": "^10.0.0",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.4.0",
+    "jose": "^6.3.1",
+    "lucide-react": "^1.96.0",
+    "mongodb": "^8.0.0",
+    "next": "16.5.3",
+    "next-auth": "^5.0.0-beta.32",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "uuid": "^14.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "dotenv": "^18.0.10",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "jest": "^30.5.2",
+    "tailwindcss": "4.3.3",
+    "ts-jest": "^29.4.15",
+    "ts-node": "^10.9.2",
+    "typescript": "^5"
+  }
+}
